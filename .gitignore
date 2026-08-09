@@ -1,0 +1,13 @@
+# Ignore all folders
+*/
+
+# Ignore Firebase credentials
+firebase.json
+
+# Ignore original files
+main.py
+predict.py
+#because it contains the original keys i dint maintain an .env files .so i duplicated these with mainfunc.py and predictdup.py i didnt changed the code 
+only replaced the keys with duplicates
+# Ignore large trained models
+*.pkl

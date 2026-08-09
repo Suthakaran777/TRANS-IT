@@ -1,0 +1,74 @@
+{
+  "buses": {
+
+    "S7": {
+
+      "busId":0,
+
+      "occupancy":30
+
+    },
+
+
+    "23": {
+
+      "busId":1,
+
+      "occupancy":20
+
+    }
+
+  },
+
+
+  "busStops": {
+
+    "TownHall": {
+
+      "stopId":0,
+
+      "waitingCrowd":40
+
+    },
+
+
+    "RailwayStation": {
+
+      "stopId":1,
+
+      "waitingCrowd":25
+
+    }
+
+  },
+
+
+  "userRequest": {
+
+    "source":"RailwayStation"
+
+  },
+
+
+  "prediction": {
+
+    "S7": {
+
+      "expectedOccupancy":0,
+
+      "boardingProbability":"LOW"
+
+    },
+
+
+    "23": {
+
+      "expectedOccupancy":0,
+
+      "boardingProbability":"LOW"
+
+    }
+
+  }
+
+}
